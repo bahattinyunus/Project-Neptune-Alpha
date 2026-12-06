@@ -200,3 +200,7 @@ Bu proje bir açık kaynak eğitim doktrini olup, topluluk katkılarına açıkt
 > — *Bahattin Yunus Çetin*
 
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
